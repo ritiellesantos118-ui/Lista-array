@@ -1,0 +1,43 @@
+
+body {
+    background-color: #f0ddf8; 
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+
+}
+
+
+
+.livro-item {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #fc7cfc;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #f7baf2;
+    transition: background 0.3s;
+
+}
+
+
+
+.livro-item:hover {
+    background-color: #f8abe7;
+
+}
+
+
+.info-autor {
+    display: none;
+    margin-top: 5px;
+    color: #180816;
+    font-weight: bold;
+
+}
+
+
+.livro-item.ativo .info-autor {
+    display: block;
+
+}
